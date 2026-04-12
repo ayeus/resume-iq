@@ -1,0 +1,27 @@
+{
+  "SDE": {
+    "summary": "Software engineering profile focused on backend, frontend, and systems development.",
+    "priority_sections": ["skills", "experience", "projects"],
+    "skills": ["Python", "JavaScript", "React", "FastAPI", "MongoDB", "Docker", "AWS"]
+  },
+  "Data Analyst": {
+    "summary": "Analytics profile focused on reporting, experimentation, and data storytelling.",
+    "priority_sections": ["skills", "projects", "experience"],
+    "skills": ["SQL", "Python", "Pandas", "Power BI", "Tableau", "Excel", "Statistics"]
+  },
+  "DevOps": {
+    "summary": "Infrastructure and automation profile focused on cloud, CI/CD, and observability.",
+    "priority_sections": ["skills", "experience", "certifications"],
+    "skills": ["Docker", "Kubernetes", "Terraform", "AWS", "CI/CD", "Linux", "Monitoring"]
+  },
+  "PM": {
+    "summary": "Product profile focused on customer discovery, execution, and stakeholder management.",
+    "priority_sections": ["experience", "projects", "skills"],
+    "skills": ["Roadmapping", "Prioritization", "Analytics", "Experimentation", "Agile", "Communication"]
+  },
+  "Other": {
+    "summary": "Flexible profile bucket for custom roles and transferable skills.",
+    "priority_sections": ["skills", "experience", "projects"],
+    "skills": ["Communication", "Leadership", "Problem Solving", "Collaboration"]
+  }
+}
