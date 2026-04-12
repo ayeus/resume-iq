@@ -4,33 +4,35 @@ ResumeIQ is an AI-powered resume analyzer built with FastAPI, Beanie, MongoDB, R
 
 ## Tech Stack
 
-- Backend: Python 3.11, FastAPI, Motor, Beanie, MongoDB, JWT, passlib, spaCy, scikit-learn, sentence-transformers, NLTK, Gemini, Cloudinary
-- Frontend: React 18, Vite, Tailwind CSS v3, React Router v6, Axios, React Hook Form, Zod, Zustand, Recharts, React Dropzone, React Hot Toast, jsPDF, Lucide React
+* Backend: Python 3.11, FastAPI, Motor, Beanie, MongoDB, JWT, passlib, spaCy, scikit-learn, sentence-transformers, NLTK, Gemini, Cloudinary
+* Frontend: React 18, Vite, Tailwind CSS v3, React Router v6, Axios, React Hook Form, Zod, Zustand, Recharts, React Dropzone, React Hot Toast, jsPDF, Lucide React
 
 ## Backend Setup
 
 1. Create and activate a Python 3.11 virtual environment inside `backend/`.
+
 2. Install dependencies:
 
-```powershell
+```bash
 cd backend
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 3. Copy `.env.example` to `.env` and provide real values for:
-   - `MONGODB_URL`
-   - `DB_NAME`
-   - `JWT_SECRET_KEY`
-   - `GEMINI_API_KEY`
-   - `CLOUDINARY_CLOUD_NAME`
-   - `CLOUDINARY_API_KEY`
-   - `CLOUDINARY_API_SECRET`
-   - `FRONTEND_URL`
+
+* MONGODB_URL
+* DB_NAME
+* JWT_SECRET_KEY
+* GEMINI_API_KEY
+* CLOUDINARY_CLOUD_NAME
+* CLOUDINARY_API_KEY
+* CLOUDINARY_API_SECRET
+* FRONTEND_URL
 
 4. Start the backend:
 
-```powershell
+```bash
 cd backend
 .\.venv\Scripts\python.exe -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
 ```
@@ -39,7 +41,7 @@ cd backend
 
 1. Install dependencies:
 
-```powershell
+```bash
 cd frontend
 npm install
 ```
@@ -52,29 +54,22 @@ VITE_API_URL=http://localhost:8000/api/v1
 
 3. Start the frontend:
 
-```powershell
+```bash
 cd frontend
 npm run dev
 ```
 
 ## Key Features
 
-- JWT auth with signup, login, refresh, logout, and profile APIs
-- Resume upload for PDF and DOCX with server-side MIME validation
-- Resume parsing for contact info, sections, skills, projects, education, and certifications
-- ATS analysis with skills score, keyword score, semantic similarity, section completeness, and action verb scoring
-- Gemini-powered suggestions, interview questions, and cover letter generation with fallback behavior
-- Resume vault, JD library, analysis history, score trend charts, and downloadable PDF reports
-
-## Verified During Build
-
-- Backend app import succeeded
-- Frontend production build succeeded
-- Backend `/health` endpoint served successfully
-- Auth signup flow succeeded through an in-process API test
+* JWT authentication (signup, login, refresh, logout, profile)
+* Resume upload (PDF/DOCX with validation)
+* Resume parsing (skills, education, projects, certifications)
+* ATS scoring (skills, keywords, semantic similarity, sections)
+* Gemini AI suggestions, interview questions, cover letters
+* Resume vault, JD library, analytics dashboard, PDF reports
 
 ## Notes
 
-- If `en_core_web_sm` is missing, install it in the backend virtual environment.
-- If Gemini or Cloudinary credentials are not configured, the app uses safe fallback behavior for local development.
-- If port `8000` is already in use locally, start the backend on a different port and update `VITE_API_URL` accordingly.
+* Install `en_core_web_sm` if missing
+* Gemini/Cloudinary fallback works without API keys
+* Change port if 8000 is already in use
